@@ -1,6 +1,10 @@
-![Tinsley as Linko](./cover.svg)
+[![Tinsley As Linko](./cover.svg)](https://gamebanana.com/mods/757419)
 
-# 汀思黎替换灵可 · Tinsley as Linko
+# [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419)
+
+[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+
+[![Tinsley As Linko | 汀思黎替换灵可](https://images.gamebanana.com/img/ss/mods/6b21055f3147b.jpg)](https://gamebanana.com/mods/757419)
 
 将灵可的模型替换为汀思黎。感谢《白银之城》开源。  
 Replace Linko’s model with Tinsley. Credit to 白银之城 for the original release.
@@ -9,7 +13,7 @@ Replace Linko’s model with Tinsley. Credit to 白银之城 for the original re
 
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
-| [GameBanana ↗](https://gamebanana.com/dl/1940031) | 1.7.1 | `tinsley_as_linko_v171.zip` |
+| [GameBanana ↗](https://gamebanana.com/mods/757419) | 1.7.1 | `tinsley_as_linko_v171.zip` |
 | [GitHub ↗](https://github.com/Acanddd/Tinsley-As-Linko/releases/download/v1.7.1/Tinsley_As_Linko_v1.7.1.zip) | 1.7.1 | `Tinsley_As_Linko_v1.7.1.zip` |
 
 [发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Tinsley-As-Linko/releases/tag/v1.7.1)
@@ -36,6 +40,6 @@ Include your region, game version, ZIP name and steps to reproduce.
 ---
 
 **[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
-[Ride Together](https://github.com/Acanddd/RideTogether) · [Draco](https://github.com/Acanddd/Draco-AllCharacters-Ride) · [Taycan Elyms](https://github.com/Acanddd/Taycan-Elyms) · [Spyder Roof](https://github.com/Acanddd/918-Spyder-Roof)
+[Ride Together | 载具同乘](https://gamebanana.com/mods/740639) · [Draco All Characters Ride](https://gamebanana.com/mods/737767) · [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088) · [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
