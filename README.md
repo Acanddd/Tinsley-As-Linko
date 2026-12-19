@@ -1,25 +1,25 @@
-[![Tinsley As Linko](./cover.svg)](https://gamebanana.com/mods/757419)
+[![Tinsley As Linko](./acan-skyline.svg)](https://gamebanana.com/mods/757419)
 
-# [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419)
+## [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419)
 
-[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+**[↓ 下载 / Download · 1.7.1](https://github.com/Acanddd/Tinsley-As-Linko/releases/download/v1.7.1/Tinsley_As_Linko_v1.7.1.zip)**　 ·　[GameBanana](https://gamebanana.com/mods/757419)　 ·　[发行说明 / Release notes](https://github.com/Acanddd/Tinsley-As-Linko/releases/tag/v1.7.1)
 
 [![Tinsley As Linko | 汀思黎替换灵可](https://images.gamebanana.com/img/ss/mods/6b21055f3147b.jpg)](https://gamebanana.com/mods/757419)
 
 将灵可的模型替换为汀思黎。感谢《白银之城》开源。  
 Replace Linko’s model with Tinsley. Credit to 白银之城 for the original release.
 
-## 下载 / Downloads
+<details>
+<summary>文件名与校验 / Files and checksums</summary>
 
-| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| 平台 / Platform | 版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/mods/757419) | 1.7.1 | `tinsley_as_linko_v171.zip` |
 | [GitHub ↗](https://github.com/Acanddd/Tinsley-As-Linko/releases/download/v1.7.1/Tinsley_As_Linko_v1.7.1.zip) | 1.7.1 | `Tinsley_As_Linko_v1.7.1.zip` |
 
-[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Tinsley-As-Linko/releases/tag/v1.7.1)
+[SHA-256](https://github.com/Acanddd/Tinsley-As-Linko/releases/download/v1.7.1/SHA256SUMS.txt) · [acan](https://gamebanana.com/members/6058547)
 
-按文件名选择附件。页面版本号可能与包名不同。  
-Match the filename above when the page version differs.
+</details>
 
 ## 安装 / Installation
 
